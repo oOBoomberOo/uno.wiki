@@ -1,6 +1,10 @@
 # Welcome to Uno the wiki!
 before we start, keep in mind that this datapack doesn't have the rule set in itself that means everyone can draw a card whenever they want the only thing this datapack provide is a desk of Uno.
 
+## Uno Table
+this table is needed to play Uno.  
+[How to build an Uno table](https://youtu.be/awTNeXQKtyM)
+
 ## Joining & Leaving
 type `/trigger bb.join` within 8 blocks of the table to join the game.  
 type `/trigger bb.leave` to leave the game, wander too far from the table will also automatically leave the game as well.
